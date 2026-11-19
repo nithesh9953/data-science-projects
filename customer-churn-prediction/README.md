@@ -12,6 +12,7 @@ This project predicts customer churn using machine learning.
 - EDA
 - Feature Engineering
 - Model Building
+- Accuracy
 
 ## Result:
 Achieved ~78% accuracy in predicting churn.
